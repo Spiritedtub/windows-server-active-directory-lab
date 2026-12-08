@@ -30,4 +30,12 @@
 
 **Takeaway.** If an access check depends on group membership, verify the group in the user’s new session after making the change in Active Directory.
 
+## Ticket 4 · Departmental Group Policy restriction
+
+**Task.** Restrict access to Control Panel for the Finance OU's test users.
+
+**Change.** I created a user-based GPO, configured the Control Panel restriction under User Configuration, and linked the GPO to the Finance OU.
+
+**Verification.** I refreshed Group Policy with `gpupdate /force` on the Windows 11 workstation and verified that the restriction applied in the targeted user's session.
+
 [Microsoft Learn · whoami command](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/whoami)
