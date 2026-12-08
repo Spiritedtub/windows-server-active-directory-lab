@@ -2,6 +2,8 @@
 
 I built a small Windows domain in VirtualBox with two VMs: a Windows Server 2022 domain controller running Active Directory Domain Services (AD DS) and DNS, and a Windows 11 workstation.
 
+**[Read the redacted lab walkthrough (PDF)](docs/Home_Lab_Redacted.pdf)** · Three pages covering the lab setup, DNS fix, and account support tests, with four screenshots.
+
 ## Troubleshooting a domain join
 
 The workstation could reach the domain controller by IP, but it could not locate the domain. I used `ping`, `ipconfig`, and `nslookup` to trace the issue to the workstation’s DNS settings. I pointed the client to the domain controller for DNS, verified that the domain resolved, joined the workstation, and confirmed a domain-user sign-in with `whoami`.
