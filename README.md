@@ -2,7 +2,7 @@
 
 I deployed a Windows Server 2022 domain controller and a Windows 11 workstation in VirtualBox. I set up the network and Active Directory, diagnosed why the client could not find the domain, and used the joined workstation to run simulated Tier 1 support tickets.
 
-**[Read the redacted lab walkthrough (PDF)](docs/Home_Lab_Redacted.pdf)** · Five pages covering deployment, configuration, troubleshooting, and ticket verification.
+**[Read the redacted lab walkthrough (PDF)](docs/Home_Lab_Redacted.pdf)** · Nine pages with 18 screenshots covering VirtualBox setup, Windows Server installation, Active Directory deployment, Windows 11 domain join, DNS troubleshooting, and simulated help desk tickets.
 
 ## 1. Deploy Windows Server and Active Directory
 
